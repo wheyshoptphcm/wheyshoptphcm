@@ -5,7 +5,6 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 🌐 Website: [https://wheyshop.vn](https://wheyshop.vn)
 
 ## Danh mục sản phẩm
-
 - [Whey Protein](https://wheyshop.vn/whey-protein)
 - [Sữa tăng cân](https://wheyshop.vn/sua-tang-can)
 - [Creatine](https://wheyshop.vn/creatine)
@@ -15,15 +14,14 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 ### Whey Protein
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
-## Về WheyShop
+### Sữa Tăng Cân — https://wheyshop.vn/sua-tang-can — So sánh Mass Gainer theo mức calo (250 đến hơn 1.200 calo/lần), giá mỗi 1.000 calo từ ~85.000đ (kiểm tra 12/12/2026), chọn theo thể trạng.
 
-- Thành lập: 2014
+## Về WheyShop
 - Hệ thống 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM
 - Hotline: 0965 33 58 58
 - Sản phẩm chính hãng, đủ tem phụ, tư vấn theo mục tiêu tập luyện
 - Giao hàng toàn quốc
 
 ## Liên hệ
-
 - Website: [https://wheyshop.vn](https://wheyshop.vn)
 - Hotline: 0965 33 58 58
