@@ -12,6 +12,9 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 - [Dầu cá Omega-3](https://wheyshop.vn/dau-ca-omega-3)
 - [Vitamin & Khoáng chất](https://wheyshop.vn/vitamin-khoang-chat)
 
+### Whey Protein
+[Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
+
 ## Về WheyShop
 
 - Thành lập: 2014
