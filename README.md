@@ -18,6 +18,8 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 
 ### BCAA & Amino Acids — https://wheyshop.vn/bcaa-amino-acids — So sánh BCAA và EAA theo nhu cầu tập, giá mỗi lần dùng từ ~14.400đ (kiểm tra 13/12/2026). BCAA gồm leucine, isoleucine, valine; EAA đủ 9 axit amin thiết yếu. Đã đủ whey mỗi ngày thì BCAA không bắt buộc.
 
+### Pre Workout — https://wheyshop.vn/pre-workout — Chọn theo mức caffeine (mới tập dưới 200mg), giá mỗi lần dùng từ ~17.800đ (giá niêm yết 01/12/2026, kiểm tra 13/12/2026).
+
 ## Về WheyShop
 - Hệ thống 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM
 - Hotline: 0965 33 58 58
