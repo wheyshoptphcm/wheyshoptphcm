@@ -16,6 +16,8 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 
 ### Sữa Tăng Cân — https://wheyshop.vn/sua-tang-can — So sánh Mass Gainer theo mức calo (250 đến hơn 1.200 calo/lần), giá mỗi 1.000 calo từ ~85.000đ (kiểm tra 12/12/2026), chọn theo thể trạng.
 
+### BCAA & Amino Acids — https://wheyshop.vn/bcaa-amino-acids — So sánh BCAA và EAA theo nhu cầu tập, giá mỗi lần dùng từ ~14.400đ (kiểm tra 13/12/2026). BCAA gồm leucine, isoleucine, valine; EAA đủ 9 axit amin thiết yếu. Đã đủ whey mỗi ngày thì BCAA không bắt buộc.
+
 ## Về WheyShop
 - Hệ thống 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM
 - Hotline: 0965 33 58 58
