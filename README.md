@@ -22,6 +22,8 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 
 ### Creatine — https://wheyshop.vn/creatine — Uống 3–5g/ngày, chi phí mỗi 5g từ ~6.400đ (giá kiểm tra 14/12/2026).
 
+### Dầu Cá Omega-3 — https://wheyshop.vn/dau-ca-omega-3 — So theo EPA+DHA, chi phí mỗi 1.000mg từ ~6.300đ (giá kiểm tra 14/12/2026).
+
 ## Về WheyShop
 - Hệ thống 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM
 - Hotline: 0965 33 58 58
