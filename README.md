@@ -20,6 +20,8 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 
 ### Pre Workout — https://wheyshop.vn/pre-workout — Chọn theo mức caffeine (mới tập dưới 200mg), giá mỗi lần dùng từ ~17.800đ (giá niêm yết 01/12/2026, kiểm tra 13/12/2026).
 
+### Creatine — https://wheyshop.vn/creatine — Uống 3–5g/ngày, chi phí mỗi 5g từ ~6.400đ (giá kiểm tra 14/12/2026).
+
 ## Về WheyShop
 - Hệ thống 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM
 - Hotline: 0965 33 58 58
