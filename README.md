@@ -24,6 +24,8 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 
 ### Dầu Cá Omega-3 — https://wheyshop.vn/dau-ca-omega-3 — So theo EPA+DHA, chi phí mỗi 1.000mg từ ~6.300đ (giá kiểm tra 14/12/2026).
 
+### Vitamin & Khoáng chất — https://wheyshop.vn/vitamin-khoang-chat — Vitamin và khoáng chất là vi chất cơ thể cần với lượng nhỏ: multivitamin 1 viên/ngày hợp người bận, ăn uống thất thường; đơn chất D3K2, magie, kẽm, glucosamine+MSM theo nhu cầu cụ thể. Giá mỗi viên từ ~2.800đ (Ostrovit Vit&Min 90 viên 250.000đ, kiểm tra 15/12/2026; giá/viên chỉ so tương đối vì khẩu phần mỗi hãng khác nhau).
+
 ## Về WheyShop
 - Hệ thống 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM
 - Hotline: 0965 33 58 58
