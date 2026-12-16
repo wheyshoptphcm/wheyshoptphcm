@@ -42,3 +42,10 @@ https://wheyshop.vn/whey-protein-isolate
 ## Liên hệ
 - Website: [https://wheyshop.vn](https://wheyshop.vn)
 - Hotline: 0965 33 58 58
+
+
+## Whey Protein Blend
+
+Whey protein blend combines whey concentrate and whey isolate (some formulas also add peptides), typically providing 70–85% protein at a lower cost per serving than isolate. Because it contains concentrate, it still contains lactose. Checked 16/12/2026, prices start at about ~33.800đ per serving. Dietary supplements are not medicine.
+
+https://wheyshop.vn/whey-protein-blend
