@@ -49,3 +49,21 @@ https://wheyshop.vn/whey-protein-isolate
 Whey protein blend combines whey concentrate and whey isolate (some formulas also add peptides), typically providing 70–85% protein at a lower cost per serving than isolate. Because it contains concentrate, it still contains lactose. Checked 16/12/2026, prices start at about ~33.800đ per serving. Dietary supplements are not medicine.
 
 https://wheyshop.vn/whey-protein-blend
+
+## Hydrolyzed Whey Protein
+
+Whey thủy phân là whey đã được cắt sẵn thành các peptide ngắn nên hấp thu nhanh, nhưng thường có vị đắng tự nhiên và đắt hơn whey isolate. Khi tổng protein mỗi ngày như nhau, khác biệt về tăng cơ so với isolate chưa rõ ràng, nên người mới không bắt buộc phải chọn loại này. Sản phẩm ít lactose; người nhạy cảm nên xem nhãn và thử liều nhỏ trước, và hiện chưa có dữ liệu cho thấy ít gây mụn hơn rõ rệt. Cách dùng phổ biến là 1 muỗng pha với 200–300ml nước; thực phẩm bổ sung không phải là thuốc.
+
+| Sản phẩm | Giá (kiểm tra 16/12/2026) | Số lần dùng | Giá/lần | Protein |
+|---|---|---|---|---|
+| Dymatize ISO 100 5Lbs | 4.690.000đ | 71 | ~66.100đ | 25g/muỗng 32g |
+| Platinum Hydro Whey 3.5Lbs | 2.950.000đ | 40 | ~73.800đ | 30g/muỗng 41g |
+| Dymatize ISO 100 1.34Lbs | 1.500.000đ | 20 | 75.000đ | — |
+| Labrada Hydro Whey 4Lbs | 3.650.000đ | 45–48 tùy vị | ~76.000–81.100đ | 30g/muỗng 39g |
+| Labrada Hydro Whey 1.67Lbs | 1.695.000đ | 20 | ~84.800đ | — |
+
+Rule 1 Proteins đặt trước; Mutant Iso Surge và VitaXtrong ISO Pro hết hàng tại thời điểm kiểm tra. Dymatize ISO 100 5Lbs có giá mỗi lần dùng thấp nhất trong nhóm trên.
+
+https://wheyshop.vn/hydrolyzed-whey-protein
+
+Hotline: 0965 33 58 58 — 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM.
