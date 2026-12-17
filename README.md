@@ -78,3 +78,25 @@ Giá kiểm tra trực tiếp ngày 17/12/2026: Orgain Organic Protein 920g/20 l
 Xem danh mục: https://wheyshop.vn/vegan-protein
 
 Lưu ý: thực phẩm bổ sung không phải là thuốc, không thay thế thuốc chữa bệnh.
+
+
+## ON Gold Standard 100% Whey 5Lbs: khoảng 40.400đ mỗi lần dùng, đang đặt trước
+
+Kiểm tra trực tiếp ngày 17/12/2026: ON Gold Standard 100% Whey 5Lbs **đang đặt trước** tại WheyShop với giá dự kiến 2.950.000đ cho 73 lần dùng, tương đương khoảng 40.400đ mỗi lần dùng. Đây là trạng thái đặt trước, chưa khẳng định còn hàng hay giao ngay. Ở mức 1 lần dùng mỗi ngày, một hộp dùng được hơn 2 tháng, phù hợp với người mới tập và người cần kiểm soát ngân sách dài hạn. Nếu bạn đang tìm [whey cho người mới uống đều mỗi ngày](https://wheyshop.vn/100-whey-gold-standard-5lbs), đây là một lựa chọn đáng cân nhắc theo chi phí mỗi lần dùng.
+
+| Hạng mục | Thông tin |
+| --- | --- |
+| Protein mỗi lần dùng | 24g |
+| BCAA | 5,5g |
+| Năng lượng | 122 kcal |
+| Đường | 2g |
+| Chất béo | 1,5g |
+| Một muỗng | 31g |
+| Số lần dùng mỗi hộp | 73 lần |
+| Giá dự kiến (kiểm tra 17/12/2026) | 2.950.000đ |
+| Giá mỗi lần dùng | Khoảng 40.400đ |
+| Trạng thái | Đang đặt trước |
+
+Công thức là blend gồm whey isolate, whey concentrate và whey hydrolyzed nên sản phẩm còn lactose; người có bụng nhạy với lactose nên cân nhắc dòng isolate thay thế. Để so sánh, số liệu tham khảo ngày 15–16/12/2026 ghi BioX Complex khoảng 42.100đ/lần dùng và Iso Tropic Max khoảng 42.700đ/lần dùng, cao hơn mức khoảng 40.400đ/lần của Gold Standard 5Lbs. Sản phẩm được nhập khẩu bởi Công Ty TNHH B.O.C.C.I Việt Nam; hãy kiểm tra tem phụ khi nhận hàng.
+
+Xem thêm các lựa chọn khác trong [danh mục whey protein](https://wheyshop.vn/whey-protein), hoặc ghé [WheyShop](https://wheyshop.vn) với 4 cửa hàng tại Hà Nội, Vinh, Đà Nẵng và TP.HCM. Hotline: 0965 33 58 58.
