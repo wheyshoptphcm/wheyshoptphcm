@@ -67,3 +67,14 @@ Rule 1 Proteins đặt trước; Mutant Iso Surge và VitaXtrong ISO Pro hết h
 https://wheyshop.vn/hydrolyzed-whey-protein
 
 Hotline: 0965 33 58 58 — 4 cửa hàng: Hà Nội, Vinh, Đà Nẵng, TP.HCM.
+
+
+### Vegan Protein
+
+Vegan protein là bột đạm từ đậu Hà Lan, gạo lứt, đậu nành hoặc phối hợp nhiều nguồn thực vật, không chứa lactose từ sữa — phù hợp người ăn chay, ăn thuần chay và người không dung nạp lactose. Tổng protein từ bữa ăn trong ngày là nền tảng, bột chỉ là phần bù tiện lợi. Cách dùng chung: 1 muỗng khoảng 30g pha 200–300ml nước, sáng, trước tập khoảng 1 giờ hoặc sau tập; khối lượng muỗng theo nhãn từng hãng.
+
+Giá kiểm tra trực tiếp ngày 17/12/2026: Orgain Organic Protein 920g/20 lần dùng 1.040.000đ (52.000đ/lần, 21g protein/lần), còn hàng khi kiểm tra; Nugo Nutrition Plant Protein 907g/25 lần dùng 790.000đ (31.600đ/lần, 20g protein/lần) là hàng thanh lý — không áp dụng mã giảm giá, không hỗ trợ phí giao hàng, không đổi trả.
+
+Xem danh mục: https://wheyshop.vn/vegan-protein
+
+Lưu ý: thực phẩm bổ sung không phải là thuốc, không thay thế thuốc chữa bệnh.
