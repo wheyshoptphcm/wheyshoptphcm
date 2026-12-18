@@ -114,3 +114,18 @@ BioX Power Whey Complex 4Lbs là whey blend gồm concentrate, isolate và hydro
 | Protein mỗi muỗng | 25–27g tùy vị (sô cô la: 26g, 140 kcal, 2g đường) |
 
 Xem [BioX Power Whey Complex 4Lbs giá mỗi lần dùng](https://wheyshop.vn/biox-power-whey-complex-4lbs-1800g), so sánh thêm trong [danh mục whey protein](https://wheyshop.vn/whey-protein), hoặc ghé [wheyshop.vn](https://wheyshop.vn) với 4 cửa hàng tại Hà Nội, Vinh, Đà Nẵng và TP.HCM; hotline 0965 33 58 58.
+
+## Ronnie Coleman Iso Tropic Max 5Lbs: hydrolyzed isolate, about 42,700 VND per serving
+
+Checked on 18/12/2026, Ronnie Coleman Iso Tropic Max 5Lbs (2.27 kg) was in stock at WheyShop. It combines hydrolyzed whey isolate and whey isolate, so it is low in lactose and suits people who want high protein with little sugar and fat per scoop. It is not suitable for anyone allergic to milk protein.
+
+| Item | Iso Tropic Max 5Lbs |
+| --- | --- |
+| Price (checked 18/12/2026) | 3,200,000 VND per 5Lbs (2.27 kg) tub, in stock |
+| Servings | 75 servings, about 42,700 VND per serving |
+| Per 30 g scoop | 25 g protein (83% per the label), 120 kcal, 5.5 g BCAA, 1 g sugar (0 g added sugar), 1 g fat |
+| Protein source | Hydrolyzed whey isolate + whey isolate, low lactose |
+| Flavours | Fruit Blast and Cookie Crumble, same price |
+| Importer | Công ty TNHH Thương mại BBT |
+
+If you are looking for a [whey ít lactose cho người siết mỡ](https://wheyshop.vn/ronnie-coleman-iso-tropic-max-5lbs-2-27kg), compare the cost per serving before choosing a tub size. [WheyShop](https://wheyshop.vn) has 4 stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City; hotline 0965 33 58 58. You can also compare options in the [bảng giá whey protein mỗi lần dùng](https://wheyshop.vn/whey-protein).
