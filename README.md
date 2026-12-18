@@ -100,3 +100,17 @@ Kiểm tra trực tiếp ngày 17/12/2026: ON Gold Standard 100% Whey 5Lbs **đa
 Công thức là blend gồm whey isolate, whey concentrate và whey hydrolyzed nên sản phẩm còn lactose; người có bụng nhạy với lactose nên cân nhắc dòng isolate thay thế. Để so sánh, số liệu tham khảo ngày 15–16/12/2026 ghi BioX Complex khoảng 42.100đ/lần dùng và Iso Tropic Max khoảng 42.700đ/lần dùng, cao hơn mức khoảng 40.400đ/lần của Gold Standard 5Lbs. Sản phẩm được nhập khẩu bởi Công Ty TNHH B.O.C.C.I Việt Nam; hãy kiểm tra tem phụ khi nhận hàng.
 
 Xem thêm các lựa chọn khác trong [danh mục whey protein](https://wheyshop.vn/whey-protein), hoặc ghé [WheyShop](https://wheyshop.vn) với 4 cửa hàng tại Hà Nội, Vinh, Đà Nẵng và TP.HCM. Hotline: 0965 33 58 58.
+
+
+## BioX Power Whey Complex 4Lbs: 25–27g protein mỗi muỗng, 52 lần dùng
+
+BioX Power Whey Complex 4Lbs là whey blend gồm concentrate, isolate và hydrolyzed một phần, nên vẫn còn ít lactose; nếu nhạy lactose, bạn nên cân nhắc whey isolate thay blend. Hũ 4Lbs có tiền hũ mềm hơn hũ 5Lbs và protein mỗi muỗng cao hơn ON Gold Standard 5Lbs (24g protein, khoảng 40.400đ/lần, 73 lần dùng nhưng hiện đang ĐẶT TRƯỚC), đổi lại BioX chỉ có 52 lần dùng. Pha 1 muỗng 35g với 250–300ml nước hoặc sữa không đường. Sản phẩm từ Canada, nhập khẩu bởi Công ty TNHH Thương mại BBT; 4 vị cùng giá và đang còn hàng tại thời điểm kiểm tra 18/12/2026.
+
+| Chỉ số | BioX Power Whey Complex 4Lbs |
+| --- | --- |
+| Giá (kiểm tra 18/12/2026) | 2.190.000đ |
+| Số lần dùng | 52 lần (muỗng 35g) |
+| Giá mỗi lần dùng | khoảng 42.100đ |
+| Protein mỗi muỗng | 25–27g tùy vị (sô cô la: 26g, 140 kcal, 2g đường) |
+
+Xem [BioX Power Whey Complex 4Lbs giá mỗi lần dùng](https://wheyshop.vn/biox-power-whey-complex-4lbs-1800g), so sánh thêm trong [danh mục whey protein](https://wheyshop.vn/whey-protein), hoặc ghé [wheyshop.vn](https://wheyshop.vn) với 4 cửa hàng tại Hà Nội, Vinh, Đà Nẵng và TP.HCM; hotline 0965 33 58 58.
