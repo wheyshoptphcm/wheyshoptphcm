@@ -147,3 +147,10 @@ Kiểm tra ngày 19/12/2026, NutraBio Whey Protein Isolate 5Lbs còn hàng với
 Nói thẳng về chi phí: mức khoảng 49.300đ/lần đắt hơn whey blend khoảng 7.000-9.000đ/lần. Nếu ngân sách chặt và bạn uống whey blend vẫn êm thì chưa cần trả thêm. Sản phẩm hợp hơn với người đang siết cân, người nhạy lactose (nên thử liều nhỏ trước) hoặc người thích nhãn thành phần rõ ràng.
 
 Xem [NutraBio Whey Protein Isolate 5Lbs chính hãng](https://wheyshop.vn/nutrabio-whey-protein-isolate-5lbs-74-servings) tại [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội, Vinh, Đà Nẵng và TP.HCM, hotline 0965 33 58 58. Trước khi quyết định, hãy đối chiếu [bảng giá whey protein mỗi lần dùng](https://wheyshop.vn/whey-protein).
+
+
+## 4 cửa hàng WheyShop — kiểm tem phụ tại chỗ
+Mua [thực phẩm bổ sung gym chính hãng tại WheyShop](https://wheyshop.vn) trực tiếp tại 4 cửa hàng: Hà Nội 336 La Thành; Vinh 48 An Dương Vương, P. Trường Thi (0961 33 85 85); Đà Nẵng 84 Lê Đình Dương, Q. Hải Châu (0386 33 58 58); TP.HCM 521/36 Cách Mạng Tháng 8, Q.10 (0971 33 85 85). Hotline 0965 33 58 58.
+Checklist 1 phút trước khi trả tiền: tem phụ tiếng Việt (nhà nhập khẩu, hạn dùng, số lô), màng seal nguyên, tính giá mỗi lần dùng = giá hũ / số lần dùng trên nhãn, hỏi rõ còn hàng, đặt trước hay thanh lý (thanh lý thường không đổi trả, không hỗ trợ phí giao).
+- [Whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
+- [Creatine monohydrate chi phí mỗi 5g](https://wheyshop.vn/creatine)
