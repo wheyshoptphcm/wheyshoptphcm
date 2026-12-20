@@ -15,6 +15,21 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+## PVL Iso Gold 4Lbs
+
+| Item | Detail |
+|---|---|
+| Product | [PVL Iso Gold 4Lbs — 27g protein, DE111](https://wheyshop.vn/pvl-iso-gold-4lbs-1-81kg) |
+| Price (checked 20/12/2026) | 3,100,000 VND per 4Lbs (1.81kg) tub, in stock |
+| Servings | About 53-55 (calculated from tub weight) |
+| Cost per serving | About 56,400-58,500 VND |
+| Per serving | 27g protein, 120 kcal, 1g fat, 1g carbohydrate, 1g sugar, 15mg cholesterol |
+| Formula | Whey isolate + hydrolyzed whey, Bacillus subtilis DE111 1 billion CFU, lactase enzyme |
+| Flavors | Iced Mocha Cappuccino, Vanilla Milkshake, Strawberry Milkshake, Ice Cream Cookie Sandwich |
+
+Honest note: this is a premium isolate. A whey blend at roughly 40,000-42,000 VND per serving is cheaper; pay more only for isolate plus hydrolysate, 27g protein at 120 kcal, and DE111 plus lactase. DE111 and lactase may support digestion but do not guarantee no bloating. Mix 1 scoop with 200-250ml cold water, 1-2 times per day. Store: [WheyShop](https://wheyshop.vn) - four stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City, hotline 0965 33 58 58. Compare: [whey protein category](https://wheyshop.vn/whey-protein).
+
+
 ## Whey Protein Isolate
 
 Whey protein isolate thường ít lactose và dễ kiểm soát calo hơn, phù hợp với người nhạy lactose hoặc đang kiểm soát năng lượng nạp vào. Tỷ lệ protein theo nhãn của các sản phẩm đang xét dao động 78-86%, vì vậy nên đọc gram protein trên mỗi khẩu phần thay vì mặc định isolate luôn trên 90%. Giá từ khoảng 42.700đ/lần dùng, kiểm tra ngày 15/12/2026.
