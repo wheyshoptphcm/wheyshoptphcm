@@ -154,3 +154,20 @@ Mua [thực phẩm bổ sung gym chính hãng tại WheyShop](https://wheyshop.v
 Checklist 1 phút trước khi trả tiền: tem phụ tiếng Việt (nhà nhập khẩu, hạn dùng, số lô), màng seal nguyên, tính giá mỗi lần dùng = giá hũ / số lần dùng trên nhãn, hỏi rõ còn hàng, đặt trước hay thanh lý (thanh lý thường không đổi trả, không hỗ trợ phí giao).
 - [Whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
 - [Creatine monohydrate chi phí mỗi 5g](https://wheyshop.vn/creatine)
+
+## Animal Isolate Loaded 4Lbs: 25g protein, isolate đứng đầu nhưng không phải 100% isolate
+
+Kiểm tra ngày 20/12/2026, Animal Isolate Loaded 4Lbs đang mở bán tại WheyShop với giá 2.590.000đ/hũ, không có nhãn đặt trước hay thanh lý. Mỗi muỗng cung cấp 25g protein, 5,6g BCAA, 11,7g EAA và 2,7g leucine, kèm enzyme tiêu hóa papain + bromelain.
+
+| Vị | Khẩu phần | Năng lượng | Số lần dùng | Giá mỗi lần |
+| --- | --- | --- | --- | --- |
+| Brownie Batter | 35g | 130 kcal | 52 lần | ≈49.800đ/lần |
+| Cookies & Cream | 32g | 120 kcal | 56 lần | ≈46.300đ/lần |
+
+Lưu ý lactose: whey isolate đứng đầu bảng thành phần, tiếp theo là whey concentrate — đây KHÔNG phải 100% isolate và sản phẩm vẫn còn lactose. Người nhạy lactose nặng nên chọn isolate thuần hoặc hydrolyzed thay vì sản phẩm này.
+
+Sản phẩm nhập khẩu bởi Công ty TNHH Thương mại BBT, có tem phụ tiếng Việt. Phiếu kiểm nghiệm của Viện Y tế Công cộng TP.HCM với vị Brownie Batter cho kết quả khoảng 24g đạm/muỗng, gần mức nhãn 25g.
+
+Xem sản phẩm: https://wheyshop.vn/animal-isolate-loaded-whey-protein-4lbs
+
+Mua tại [WheyShop chính hãng](https://wheyshop.vn) — 4 cửa hàng Hà Nội, Vinh, Đà Nẵng và TP.HCM, hotline 0965 33 58 58. So sánh thêm trong [danh mục whey protein theo nhu cầu](https://wheyshop.vn/whey-protein).
