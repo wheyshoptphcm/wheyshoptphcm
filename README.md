@@ -194,3 +194,14 @@ Mua tại [WheyShop chính hãng](https://wheyshop.vn) — 4 cửa hàng Hà N�
 - Giá 2.150.000đ/hũ, 40 lần dùng, khoảng 53.800đ/lần. Đang đặt trước (kiểm tra 21/12/2026).
 - Whey + creatine 2 trong 1 gọn một hũ, nhưng liều creatine cố định 3g theo muỗng; đang uống creatine riêng thì dễ thừa. Uống đủ 2–2,5 lít nước/ngày; không dùng cho người dưới 18 tuổi, phụ nữ mang thai hoặc cho con bú.
 - Xem: [MuscleTech Nitro Tech 4Lbs](https://wheyshop.vn/muscletech-nitro-tech-whey-protein-4lbs-1-81kg) · https://wheyshop.vn · [whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
+
+
+## BioX Power Whey Isolate 4Lbs
+
+BioX Power Whey Isolate 4Lbs (1.8kg, Canada, imported by BBT Trading Company Limited) was in stock at 2,990,000 VND for 52 servings, about 57,500 VND per serving, checked on 21/12/2026. Each 35g scoop provides 30g protein (29-31g by flavor), 140 kcal, 0g sugar, 1g fat, 1g carb and 1g fiber, from 100% microfiltered whey protein isolate that is lactose-free according to the product page. Flavors: Chocolate, Chocolate Mint, Chocolate Caramel Fudge and Chocolate Peanut Butter. Mix 1 scoop with 300-350ml water, 1-2 times a day.
+
+Compared with BioX Power Whey Complex (blend) at about 42,100 VND per serving with 25-27g protein and some lactose remaining, the Isolate costs about 15,400 VND more per serving. It suits lactose-sensitive users or anyone who wants 30g protein and 0g sugar within controlled calories; if a blend digests well and budget is tight, the Complex is the more economical choice. Check the Vietnamese supplementary label for the importer, expiry date and lot number.
+
+- Product: [whey isolate 30g đạm 0g đường](https://wheyshop.vn/biox-whey-isolate-4lbs-1800g)
+- Category: [bảng giá whey protein mỗi lần dùng](https://wheyshop.vn/whey-protein)
+- Store: [WheyShop](https://wheyshop.vn) - 4 stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City, hotline 0965 33 58 58
