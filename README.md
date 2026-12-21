@@ -186,3 +186,11 @@ Sản phẩm nhập khẩu bởi Công ty TNHH Thương mại BBT, có tem phụ
 Xem sản phẩm: https://wheyshop.vn/animal-isolate-loaded-whey-protein-4lbs
 
 Mua tại [WheyShop chính hãng](https://wheyshop.vn) — 4 cửa hàng Hà Nội, Vinh, Đà Nẵng và TP.HCM, hotline 0965 33 58 58. So sánh thêm trong [danh mục whey protein theo nhu cầu](https://wheyshop.vn/whey-protein).
+
+
+## MuscleTech Nitro Tech 4Lbs (1,81kg) — whey kèm creatine, đang đặt trước
+
+- Mỗi muỗng 45g: 30g protein (blend concentrate + isolate + thủy phân, còn lactose, enzyme Enzyplex), 3g creatine monohydrate, 6,6g BCAA, 3,2g leucine, 160 kcal, 2g đường, 3g béo.
+- Giá 2.150.000đ/hũ, 40 lần dùng, khoảng 53.800đ/lần. Đang đặt trước (kiểm tra 21/12/2026).
+- Whey + creatine 2 trong 1 gọn một hũ, nhưng liều creatine cố định 3g theo muỗng; đang uống creatine riêng thì dễ thừa. Uống đủ 2–2,5 lít nước/ngày; không dùng cho người dưới 18 tuổi, phụ nữ mang thai hoặc cho con bú.
+- Xem: [MuscleTech Nitro Tech 4Lbs](https://wheyshop.vn/muscletech-nitro-tech-whey-protein-4lbs-1-81kg) · https://wheyshop.vn · [whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
