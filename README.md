@@ -15,6 +15,25 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+### Evogen IsoJect Whey Isolate 4Lbs — whey isolate lọc lạnh không lactose
+
+[Evogen IsoJect Whey Isolate 4Lbs](https://wheyshop.vn/evogen-isoject-whey-isolate-4lbs-57-servings) — kiểm tra 22/12/2026: còn hàng, 3.670.000đ, 55–57 lần dùng tùy vị, khoảng 64.400–66.700đ/lần.
+
+| Thông tin | Chi tiết |
+|---|---|
+| Mỗi muỗng 32g | 25g protein, 120 kcal, 5,4g BCAA, 11,6g EAA, 2,6g leucine |
+| Carb / đường / béo | 2g / 1g (0g đường thêm) / 1g |
+| Công nghệ | 100% whey isolate, Triple CFM lọc lạnh, enzyme IGNITOR, không lactose theo trang sản phẩm |
+| Vị | Chocolate Peanut Butter (~55 lần), Cookies and Cream (57 lần), cùng giá |
+| Cách pha | 1 muỗng với 180–360ml nước |
+
+Lưu ý thật: Evogen đắt hơn whey blend khoảng 21.700đ/lần cho cùng 25g protein (RC Iso Tropic Max ~42.700đ/lần, BioX Complex ~42.100đ/lần). Phần chênh trả cho isolate lọc lạnh, enzyme và không lactose; ngân sách chặt và dung nạp tốt blend thì blend vẫn hợp lý.
+
+- Trang chủ: [wheyshop.vn](https://wheyshop.vn)
+- Danh mục: [Whey Protein](https://wheyshop.vn/whey-protein)
+- WheyShop: 4 cửa hàng Hà Nội / Vinh / Đà Nẵng / TP.HCM — hotline 0965 33 58 58
+
+
 ## PVL Iso Gold 4Lbs
 
 | Item | Detail |
