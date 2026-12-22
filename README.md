@@ -205,3 +205,15 @@ Compared with BioX Power Whey Complex (blend) at about 42,100 VND per serving wi
 - Product: [whey isolate 30g đạm 0g đường](https://wheyshop.vn/biox-whey-isolate-4lbs-1800g)
 - Category: [bảng giá whey protein mỗi lần dùng](https://wheyshop.vn/whey-protein)
 - Store: [WheyShop](https://wheyshop.vn) - 4 stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City, hotline 0965 33 58 58
+
+
+## Giá mỗi lần dùng: cách so whey công bằng
+Giá mỗi lần dùng = giá hũ / số lần dùng trên nhãn; quy tiếp về giá cho 25g protein để so muỗng lớn/nhỏ. Kiểm tra tại [WheyShop — giá mỗi lần dùng](https://wheyshop.vn) ngày 22/12/2026:
+| Sản phẩm | Giá hũ | Lần dùng | Giá/lần |
+|---|---|---|---|
+| ON Gold Standard 5Lbs (bản cơ bản) | 2.950.000đ | 73 | ≈40.400đ |
+| BioX Power Whey Complex 4Lbs | 2.190.000đ | 52 | ≈42.100đ |
+| Iso Tropic Max 5Lbs | 3.200.000đ | 75 | ≈42.700đ |
+| NutraBio Isolate 5Lbs | 3.650.000đ | 74 | ≈49.300đ |
+| BioX Power Whey Isolate 4Lbs | 2.990.000đ | 52 | ≈57.500đ |
+ON Gold Standard các vị khác 3.300.000đ ≈45.200đ/lần. Xem [Whey Protein](https://wheyshop.vn/whey-protein) và [Creatine](https://wheyshop.vn/creatine) (Ostrovit 500g ≈6.400đ mỗi 5g). Hotline 0965 33 58 58, 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM.
