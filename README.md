@@ -247,3 +247,22 @@ Kiểm tra 23/12/2026: còn hàng, 4.690.000đ/hũ. Mỗi lần dùng: 25g prote
 | Vanilla | 76 | ~61.700đ | 110 kcal |
 
 Xem [Dymatize ISO 100 5Lbs giá mỗi lần dùng](https://wheyshop.vn/dymatize-iso-100-5lbs-71-servings) tại [WheyShop](https://wheyshop.vn), hoặc so sánh [whey protein chính hãng](https://wheyshop.vn/whey-protein). Hotline: 0965 33 58 58.
+
+
+## Platinum Hydro Whey 3.5Lbs — data checked December 23, 2026
+
+| Item | Value |
+| --- | --- |
+| Price | 3,300,000 VND (list 3,900,000 VND), in stock, free nationwide delivery shown on product page |
+| Servings | 40, about 82,500 VND per serving; US version 2,900,000 VND |
+| Per 41g scoop (Turbo Chocolate) | 30g protein, 8.8g BCAA, 140 kcal, 3g carbohydrate, 1g sugar, 1g fat, 35mg cholesterol, 150mg sodium |
+| Source | 100% hydrolyzed whey protein isolate, with additional BCAA added |
+| Flavors/versions | Velocity Vanilla, Turbo Chocolate, US version |
+
+Honest notes: 30g protein in a 41g scoop is only about a 73% protein ratio, below many isolates at 25g per 30-32g scoop (about 78-83%). Part of the 8.8g BCAA is added BCAA, not all naturally in the whey. At about 82,500 VND per serving this is expensive and suits people bloated on regular whey or training at high intensity, not a tight long-term budget. Mix with 280-350ml water or unsweetened milk and drink right away.
+
+- [ON Platinum Hydro Whey 3.5Lbs product page](https://wheyshop.vn/platinum-hydro-whey-3-5lbs-1-59kg)
+- [WheyShop homepage](https://wheyshop.vn)
+- [Whey protein category](https://wheyshop.vn/whey-protein)
+
+WheyShop: four stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City. Hotline 0965 33 58 58.
