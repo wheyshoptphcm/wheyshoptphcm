@@ -236,3 +236,14 @@ Giá mỗi lần dùng = giá hũ / số lần dùng trên nhãn; quy tiếp v�
 | NutraBio Isolate 5Lbs | 3.650.000đ | 74 | ≈49.300đ |
 | BioX Power Whey Isolate 4Lbs | 2.990.000đ | 52 | ≈57.500đ |
 ON Gold Standard các vị khác 3.300.000đ ≈45.200đ/lần. Xem [Whey Protein](https://wheyshop.vn/whey-protein) và [Creatine](https://wheyshop.vn/creatine) (Ostrovit 500g ≈6.400đ mỗi 5g). Hotline 0965 33 58 58, 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM.
+
+## Dymatize ISO 100 5Lbs
+
+Kiểm tra 23/12/2026: còn hàng, 4.690.000đ/hũ. Mỗi lần dùng: 25g protein, 5,5g BCAA, 2,6g leucine, 1g đường (0g đường bổ sung), 1g béo. Nguồn isolate + isolate thủy phân, rất ít lactose; chứng nhận Informed Choice; nhập khẩu bởi Công ty TNHH Sports Plus Quốc Tế. Đây không phải lựa chọn rẻ nhất — whey blend rẻ hơn mỗi lần dùng. Người dị ứng đạm sữa/đậu nành không nên dùng.
+
+| Vị | Số lần dùng | Giá mỗi lần | Năng lượng |
+|---|---|---|---|
+| Chocolate | 71 | ~66.100đ | 120 kcal |
+| Vanilla | 76 | ~61.700đ | 110 kcal |
+
+Xem [Dymatize ISO 100 5Lbs giá mỗi lần dùng](https://wheyshop.vn/dymatize-iso-100-5lbs-71-servings) tại [WheyShop](https://wheyshop.vn), hoặc so sánh [whey protein chính hãng](https://wheyshop.vn/whey-protein). Hotline: 0965 33 58 58.
