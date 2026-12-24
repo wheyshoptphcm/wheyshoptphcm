@@ -266,3 +266,12 @@ Honest notes: 30g protein in a 41g scoop is only about a 73% protein ratio, belo
 - [Whey protein category](https://wheyshop.vn/whey-protein)
 
 WheyShop: four stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City. Hotline 0965 33 58 58.
+
+
+## Labrada Hydro Whey 4Lbs
+
+Checked on 24/12/2026: 3,650,000 VND, 100% hydrolyzed whey, 30g protein per 39g scoop, 45 servings in Chocolate and 47-48 servings in some other flavors, about 76,000-81,100 VND per serving and about 25,300-27,000 VND per 10g protein. Honest take: among the most expensive whey options per gram of protein; you pay for hydrolysis and the AVATEK report shown on the product page. Beginners and tight budgets usually do better with a cheaper isolate or blend.
+
+- [Labrada Hydro Whey 4Lbs cost per serving](https://wheyshop.vn/labrada-hydro-whey-100-hydrolyzed-isolate-4lbs-45-servings)
+- [WheyShop homepage and price tables](https://wheyshop.vn)
+- [Compare whey protein by cost per serving](https://wheyshop.vn/whey-protein)
