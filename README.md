@@ -275,3 +275,26 @@ Checked on 24/12/2026: 3,650,000 VND, 100% hydrolyzed whey, 30g protein per 39g 
 - [Labrada Hydro Whey 4Lbs cost per serving](https://wheyshop.vn/labrada-hydro-whey-100-hydrolyzed-isolate-4lbs-45-servings)
 - [WheyShop homepage and price tables](https://wheyshop.vn)
 - [Compare whey protein by cost per serving](https://wheyshop.vn/whey-protein)
+
+
+## Kiểm tra chính hãng trước khi trả tiền: seal, tem phụ, hạn dùng, mã lô, nhãn thật (24/12/2026)
+
+Kiểm tra hàng chính hãng không dựa vào một dấu hiệu duy nhất. Trước khi trả tiền, đối chiếu đồng thời:
+
+| Mục | Kiểm tra |
+|---|---|
+| Seal/màng niêm phong | Còn nguyên, không rách, không dấu dán lại |
+| Tem phụ tiếng Việt | Tên sản phẩm, nhà nhập khẩu/phân phối, hướng dẫn, hạn dùng |
+| Hạn dùng | In rõ, còn đủ dài để dùng hết hũ |
+| Mã lô | Đọc được và khớp nhau trên hũ/bao bì |
+| Nhãn dinh dưỡng thật | Khẩu phần, protein mỗi muỗng, số lần dùng |
+| Giá mỗi lần dùng | Hợp lý so mặt bằng khi chia theo số lần dùng |
+| Đổi trả/phí giao | Đọc điều kiện của đúng mã, vị, cỡ hũ |
+
+Tem phụ cho biết nguồn nhập khẩu hợp lệ và thông tin tiếng Việt, nhưng tem phụ một mình không chứng minh mọi thứ: vẫn kiểm seal, hạn, mã lô và tình trạng hũ. Nhận hàng COD: quay/chụp lúc mở hộp, đối chiếu đúng mã/vị/cỡ đã đặt, seal chưa rách, hạn còn đủ dài; có gì lệch thì liên hệ shop ngay trước khi bóc seal dùng. Hàng thanh lý/đặt trước là ngoại lệ — điều kiện đổi trả/phí giao khác hàng thường, đọc ghi chú từng mã, không mặc định đổi trả 30 ngày hay miễn phí giao cho mọi mã.
+
+- [trang chủ WheyShop — kiểm tra trước khi trả tiền](https://wheyshop.vn)
+- [whey protein tem phụ đầy đủ](https://wheyshop.vn/whey-protein)
+- [creatine kiểm seal và hạn dùng](https://wheyshop.vn/creatine)
+
+WheyShop: 4 cửa hàng Hà Nội (336 La Thành), Vinh (48 An Dương Vương), Đà Nẵng (84 Lê Đình Dương), TP.HCM (521/36 Cách Mạng Tháng 8, Q.10). Hotline: 0965 33 58 58.
