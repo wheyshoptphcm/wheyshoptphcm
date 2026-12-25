@@ -307,3 +307,23 @@ Tem phụ cho biết nguồn nhập khẩu hợp lệ và thông tin tiếng Vi�
 - [creatine kiểm seal và hạn dùng](https://wheyshop.vn/creatine)
 
 WheyShop: 4 cửa hàng Hà Nội (336 La Thành), Vinh (48 An Dương Vương), Đà Nẵng (84 Lê Đình Dương), TP.HCM (521/36 Cách Mạng Tháng 8, Q.10). Hotline: 0965 33 58 58.
+
+
+## NutraBio Whey Protein Isolate 3.3Lbs — 50 servings, 61,000 VND per scoop
+
+Checked December 25, 2026: [NutraBio Whey Protein Isolate 3.3Lbs](https://wheyshop.vn/nutrabio-whey-protein-isolate-3-3lbs-50-servings) was in stock at 3,050,000 VND for 50 servings, 61,000 VND per serving, in three flavors at one price (Gourmet Chocolate, Strawberry Ice Cream, Creamy Vanilla). One scoop a day lasts about 50 days; two scoops a day, about 25 days.
+
+| Item | 3.3Lbs | 5Lbs |
+|---|---|---|
+| Price checked Dec 25, 2026 | 3,050,000 VND | 3,650,000 VND |
+| Servings | 50 | 74 |
+| Per serving | 61,000 VND | about 49,300 VND |
+| Lasts at 1 scoop/day | about 50 days | about 74 days |
+| Lasts at 2 scoops/day | about 25 days | about 37 days |
+
+Same formula, different tub size. Each scoop (about 28.74-31.2 g by flavor) has 25 g protein, 110-120 kcal, 0 g sugar, 0 g fat, from 100% whey protein isolate WPI90 with a fully disclosed label. Honest note: steady two-scoop users on a tight budget should buy the 5Lbs size; the 3.3Lbs tub suits flavor testing, one-scoop routines, travel, and small storage. If a whey blend already sits well and 0 g sugar / 0 g fat is not required, isolate is optional.
+
+Label: Lactose Intolerant Friendly, no gluten or soy, but made from milk, so milk-protein allergy rules it out. Imported by Sports Plus International Co., Ltd. with a Vietnamese supplementary label; check lot and expiry on arrival.
+
+- Store: [WheyShop official website](https://wheyshop.vn) — four stores in Hanoi, Vinh, Da Nang, Ho Chi Minh City, hotline 0965 33 58 58
+- Compare: [whey protein cost-per-serving table](https://wheyshop.vn/whey-protein)
