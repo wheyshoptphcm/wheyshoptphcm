@@ -15,6 +15,15 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+## Basic Supplements WHEY — Superior Whey Protein Blend
+
+Price checked 25/12/2026: 5Lbs (2.27kg) 2,200,000 VND for about 65 servings (about 33,800 VND per serving); 2Lbs (908g) 1,150,000 VND for about 26 servings (about 44,200 VND per serving). Each 35g scoop provides 25g protein, 130 kcal, 5g carbs, 3g sugar, 1.5g fat and 1g fiber. It is a three-source blend (whey concentrate + isolate + hydrolyzed whey), not 100% isolate, so lactose remains; flavors are Churros and Tres Leches.
+
+- [Basic WHEY 5Lbs dùng được bao lâu](https://wheyshop.vn/basic-supplements-superior-whey-protein-blend)
+- [WheyShop](https://wheyshop.vn)
+- [so sánh whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
+
+
 ### Evogen IsoJect Whey Isolate 4Lbs — whey isolate lọc lạnh không lactose
 
 [Evogen IsoJect Whey Isolate 4Lbs](https://wheyshop.vn/evogen-isoject-whey-isolate-4lbs-57-servings) — kiểm tra 22/12/2026: còn hàng, 3.670.000đ, 55–57 lần dùng tùy vị, khoảng 64.400–66.700đ/lần.
