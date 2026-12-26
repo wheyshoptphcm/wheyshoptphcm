@@ -338,3 +338,12 @@ Four flavours share the same price: Fruity Pebbles, Cocoa Pebbles, Cookies & Cre
 - Trial tub details: [ISO 100 1.34Lbs at WheyShop](https://wheyshop.vn/dymatize-iso-100-1-34lbs-20-servings)
 - Compare sizes and brands: [whey protein by cost per serving](https://wheyshop.vn/whey-protein)
 - Stores and hotline: [WheyShop](https://wheyshop.vn) — four stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City, hotline 0965 33 58 58, genuine stock with Vietnamese sub-label, inspection before payment.
+
+
+## Labrada Hydro Whey 1.67Lbs
+
+Checked live on 26/12/2026: [Labrada Hydro Whey 1.67Lbs cost per serving](https://wheyshop.vn/labrada-hydro-whey-100-hydrolyzed-isolate-1-67lbs) is 1,695,000 VND (was 1,950,000 VND) for a 1.67Lbs/760g tub with 20 servings, i.e. 84,750 VND per serving and about 28,250 VND per 10g of protein. It is in stock, not a pre-order and not clearance. Each 39g scoop provides 30g protein from 100% hydrolyzed whey isolate, 6g BCAA, 4.5g glutamine (including naturally occurring glutamic acid), 145 kcal, 4g carbs, 1g sugar (0g added), 1g fat and 160mg sodium. Chocolate and Vanilla cost the same. Imported by BBT Trading Co., Ltd.; the product page shows an AVATEK test report for Vanilla (microbiology/heavy metals not detected or below thresholds). Gift choice: a 700ml shaker or 30,000 VND off with no gift.
+
+Honest take: this small tub is the most expensive per serving in this product run and mainly suits trying the flavor and stomach comfort before committing to the 4Lbs tub (3,650,000 VND, 45 servings in Chocolate to 47-48 in other flavors, about 76,000-81,100 VND per serving). Hydrolyzed means isolate hydrolyzed further into short peptides for fast absorption, with little lactose; the natural bitterness is flavor-balanced. At equal total daily protein, muscle-building differences versus regular isolate are not clear-cut, so beginners or tight budgets do not need hydro. Contains milk/soy - do not use if allergic. Mix 1 scoop with 180-240ml cold water, never hot water.
+
+Browse the [WheyShop store network](https://wheyshop.vn) (Hanoi 336 La Thanh / Vinh 48 An Duong Vuong / Da Nang 84 Le Dinh Duong / Ho Chi Minh City 521/36 Cach Mang Thang 8, hotline 0965 33 58 58) or [compare whey protein options by goal](https://wheyshop.vn/whey-protein).
