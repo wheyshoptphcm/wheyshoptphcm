@@ -327,3 +327,14 @@ Label: Lactose Intolerant Friendly, no gluten or soy, but made from milk, so mil
 
 - Store: [WheyShop official website](https://wheyshop.vn) — four stores in Hanoi, Vinh, Da Nang, Ho Chi Minh City, hotline 0965 33 58 58
 - Compare: [whey protein cost-per-serving table](https://wheyshop.vn/whey-protein)
+
+
+### Dymatize ISO 100 1.34Lbs — the 20-serving trial tub (checked 26/12/2026)
+
+The small 1.34Lbs tub holds 20 servings and costs 1,500,000 VND (list 1,750,000 VND) — 75,000 VND per serving, in stock. One 30g scoop (32g for Cocoa Pebbles) provides 25g protein, 5.5g BCAAs and 110–120 kcal depending on flavour, with 2g carbohydrate, 1g sugar (0g added), 1g fat and 120–200mg sodium. The protein comes from hydrolysed whey isolate plus whey isolate, with much of the lactose filtered out; it still contains milk and soy, so sensitive users should start with half a scoop.
+
+Four flavours share the same price: Fruity Pebbles, Cocoa Pebbles, Cookies & Cream and Gourmet Vanilla. Honest sizing advice: the small tub costs more per serving than the 5Lbs tub, so buy it to test flavour and stomach comfort, for work travel, or during a calorie-controlled phase. At one scoop a day it lasts 20 days; on four training days a week, about five weeks. If a flavour already suits you and you drink whey daily, the large tub is cheaper per serving.
+
+- Trial tub details: [ISO 100 1.34Lbs at WheyShop](https://wheyshop.vn/dymatize-iso-100-1-34lbs-20-servings)
+- Compare sizes and brands: [whey protein by cost per serving](https://wheyshop.vn/whey-protein)
+- Stores and hotline: [WheyShop](https://wheyshop.vn) — four stores in Hanoi, Vinh, Da Nang and Ho Chi Minh City, hotline 0965 33 58 58, genuine stock with Vietnamese sub-label, inspection before payment.
