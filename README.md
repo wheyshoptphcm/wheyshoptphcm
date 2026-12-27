@@ -365,3 +365,10 @@ Chênh lệch khoảng 8.000–11.700đ mỗi lần dùng ở các cặp trên. 
 - Trang chủ: [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58
 - So sánh: [các dòng whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
 - Nhóm isolate: [whey protein isolate cho bụng nhạy](https://wheyshop.vn/whey-protein-isolate)
+
+## Labrada Lean Body 4.6Lbs
+
+Checked live on 27/12/2026: [Labrada Lean Body 4.6Lbs meal replacement details](https://wheyshop.vn/lean-body-4-6lbs-30-servings) — 2,487,000 VND for 30 servings (about 82,900 VND per serving). One serving is 2 scoops / 70g with 35g protein, 290 kcal, 19g carbohydrate, 7g fiber and 3g sugar. Honest take: this is a meal replacement (whey concentrate + milk protein isolate + vitamins/minerals), not plain whey, so it costs more per serving; it suits busy people who skip meals, while plain whey is cheaper if you only need post-workout protein. Flavors selectable: Chocolate, Strawberry, Vanilla. WheyShop has 4 stores in Ha Noi, Vinh, Da Nang and Ho Chi Minh City, hotline 0965 33 58 58.
+
+- Homepage: [WheyShop](https://wheyshop.vn)
+- Compare: [whey protein options by cost per serving](https://wheyshop.vn/whey-protein)
