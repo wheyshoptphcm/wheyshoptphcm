@@ -347,3 +347,21 @@ Checked live on 26/12/2026: [Labrada Hydro Whey 1.67Lbs cost per serving](https:
 Honest take: this small tub is the most expensive per serving in this product run and mainly suits trying the flavor and stomach comfort before committing to the 4Lbs tub (3,650,000 VND, 45 servings in Chocolate to 47-48 in other flavors, about 76,000-81,100 VND per serving). Hydrolyzed means isolate hydrolyzed further into short peptides for fast absorption, with little lactose; the natural bitterness is flavor-balanced. At equal total daily protein, muscle-building differences versus regular isolate are not clear-cut, so beginners or tight budgets do not need hydro. Contains milk/soy - do not use if allergic. Mix 1 scoop with 180-240ml cold water, never hot water.
 
 Browse the [WheyShop store network](https://wheyshop.vn) (Hanoi 336 La Thanh / Vinh 48 An Duong Vuong / Da Nang 84 Le Dinh Duong / Ho Chi Minh City 521/36 Cach Mang Thang 8, hotline 0965 33 58 58) or [compare whey protein options by goal](https://wheyshop.vn/whey-protein).
+
+
+## Mua hũ nhỏ thử trước hay ôm hũ lớn? Tính giá mỗi lần dùng (kiểm tra 27/12/2026)
+
+Hũ nhỏ luôn đắt hơn mỗi lần dùng, nhưng khoản chênh có thể đáng nếu bạn chưa biết vị nào hợp, bụng có êm không, nhạy lactose, vốn ít hoặc uống không đều. Hũ lớn rẻ hơn khi đã uống quen 1–2 muỗng/ngày đều đặn. Khoảng 20 lần dùng đủ để biết hợp hay không; đừng ôm hũ lớn vị lạ lần đầu.
+
+| Sản phẩm | Hũ nhỏ | Giá/lần | Hũ lớn | Giá/lần |
+|---|---|---:|---|---:|
+| Basic Supplements WHEY | 2Lbs 1.150.000đ/~26 lần | ~44.200đ | 5Lbs 2.200.000đ/~65 lần | ~33.800đ |
+| NutraBio Isolate | 3.3Lbs 3.050.000đ/50 lần | 61.000đ | 5Lbs 3.650.000đ/74 lần | ~49.300đ |
+| Dymatize ISO 100 | 1.34Lbs 1.500.000đ/20 lần | 75.000đ | 5Lbs 4.790.000đ/71 lần | ~67.500đ |
+| Labrada Hydro Whey | 1.67Lbs 1.695.000đ/20 lần | 84.750đ | 4Lbs 3.650.000đ/45–48 lần | ~76.000–81.100đ |
+
+Chênh lệch khoảng 8.000–11.700đ mỗi lần dùng ở các cặp trên. Cách tính: giá hũ ÷ số lần dùng trên nhãn, rồi nhân số muỗng thật sự uống mỗi tháng. Kiểm tra tem phụ tiếng Việt và nguồn chính hãng trước khi mua.
+
+- Trang chủ: [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58
+- So sánh: [các dòng whey protein theo giá mỗi lần dùng](https://wheyshop.vn/whey-protein)
+- Nhóm isolate: [whey protein isolate cho bụng nhạy](https://wheyshop.vn/whey-protein-isolate)
