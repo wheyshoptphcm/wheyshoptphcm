@@ -389,3 +389,12 @@ Hợp với người bận, hay bỏ bữa hoặc đi công tác cần một b�
 - Chi tiết gói lẻ: [Labrada Lean Body MRP 79g tại WheyShop](https://wheyshop.vn/labrada-lean-body-mrp-1-goi-79g)
 - Trang chủ: [WheyShop — 4 cửa hàng Hà Nội, Vinh, Đà Nẵng, TP.HCM](https://wheyshop.vn) — hotline 0965 33 58 58
 - So sánh thêm: [các dòng whey protein nếu chỉ cần đạm](https://wheyshop.vn/whey-protein)
+
+### Mutant Mass 15Lbs
+
+[Mutant Mass 15Lbs (6.8kg)](https://wheyshop.vn/mutant-mass-15lbs) — 1 khẩu phần 2 muỗng 140g cho 550 kcal, 28g protein, 102g carb, 6g chất xơ, 9g đường (0g đường bổ sung). Nhãn ghi cột 2 khẩu phần 280g là 1.100 kcal — đó không phải 1 lần dùng. Nửa khẩu phần 1 muỗng khoảng 275 kcal, 14g protein, phù hợp bắt đầu tuần đầu.
+
+Giá kiểm tra 28/12/2026: 2.300.000đ/49 lần, khoảng 46.900đ/lần, khoảng 85.000đ mỗi 1.000 calo — rẻ nhất trong 3 dòng mass đang bán (Labrada Muscle Mass Gainer khoảng 108.000đ/1.000 calo; Biotech Hyper Mass khoảng 126.000đ/1.000 calo). Khẩu phần vừa 550 kcal hợp người gầy vừa uống đều mỗi ngày; mass là bữa phụ cộng calo, không thay bữa chính.
+
+Xem thêm tại [WheyShop](https://wheyshop.vn) và danh mục [Sữa tăng cân](https://wheyshop.vn/sua-tang-can). Hotline 0965 33 58 58.
+
