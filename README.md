@@ -372,3 +372,20 @@ Checked live on 27/12/2026: [Labrada Lean Body 4.6Lbs meal replacement details](
 
 - Homepage: [WheyShop](https://wheyshop.vn)
 - Compare: [whey protein options by cost per serving](https://wheyshop.vn/whey-protein)
+
+
+## Labrada Lean Body MRP gói 79g — bữa ăn thay thế, không phải whey thuần (28/12/2026)
+
+Nói thẳng: đây là bữa ăn thay thế (MRP) dạng gói, không phải whey thuần. Một gói 79g cho 40g protein, 325 kcal, 21g carb, 9g chất xơ, 6g đường (5g đường bổ sung) và 22 vitamin/khoáng chất. Pha với 300–500ml nước. Vị: Vanilla, Strawberry, Chocolate. Nhập khẩu bởi Công ty TNHH Thương mại BBT.
+
+| Lựa chọn | Giá kiểm tra 28/12/2026 | Tính ra |
+|---|---:|---:|
+| 1 gói lẻ 79g | 75.000đ | 75.000đ/gói |
+| Combo 30 gói | 2.250.000đ | vẫn 75.000đ/gói |
+| Hũ Lean Body 4.6Lbs (kiểm tra 27/12/2026) | khoảng 82.900đ/lần | 35g đạm/lần |
+
+Hợp với người bận, hay bỏ bữa hoặc đi công tác cần một bữa gọn trong gói. Nếu bạn chỉ cần đạm sau tập, whey thường sẽ rẻ hơn — MRP trả tiền cho cả carb, xơ, vitamin/khoáng của một bữa ăn, không chỉ protein.
+
+- Chi tiết gói lẻ: [Labrada Lean Body MRP 79g tại WheyShop](https://wheyshop.vn/labrada-lean-body-mrp-1-goi-79g)
+- Trang chủ: [WheyShop — 4 cửa hàng Hà Nội, Vinh, Đà Nẵng, TP.HCM](https://wheyshop.vn) — hotline 0965 33 58 58
+- So sánh thêm: [các dòng whey protein nếu chỉ cần đạm](https://wheyshop.vn/whey-protein)
