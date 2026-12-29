@@ -15,6 +15,25 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+## Chọn mass theo calo cần bù, không theo tên gọi tăng cân nhanh
+
+Thiếu ít calo, muốn lên chậm, sợ mỡ → khoảng 250 kcal/lần. Gầy vừa, mới dùng mass → 500–600 kcal/khẩu phần. Rất gầy, ăn ít → trên 1.000 kcal, nhưng bắt đầu nửa khẩu phần và chia 2 cữ. Số liệu kiểm tra 29/12/2026, giá có thể thay đổi.
+
+| Sản phẩm | Mỗi khẩu phần | Giá mỗi lần | Giá mỗi 1.000 calo |
+|---|---|---:|---:|
+| Biotech Hyper Mass 8.8Lbs | 254 kcal, 20g protein, 38g carb, 3,25g creatine / 65g; 1.950.000đ/61 lần | ≈32.000đ | ≈126.000đ — đắt nhất theo calo vì muỗng nhỏ |
+| Mutant Mass 15Lbs | 550 kcal, 28g protein, 102g carb, 9g đường (0g bổ sung) / 140g; 2.300.000đ/49 lần | ≈46.900đ | ≈85.000đ — rẻ nhất theo calo |
+| Labrada Muscle Mass Gainer 12Lbs | 1.265 kcal, 52g protein, 254g carb, 20g đường (17g bổ sung) / 341g pha nước; 2.190.000đ/16 lần | ≈136.900đ | ≈108.000đ; nửa khẩu phần ≈632 kcal |
+
+Lưu ý: 1.100 kcal của Mutant Mass là 2 khẩu phần, không phải 1 lần dùng. Bắt đầu nửa khẩu phần trong tuần đầu, theo dõi cân mỗi tuần. Mass là bữa phụ bù calo, không thay bữa chính và không bảo đảm tăng cân/tăng cơ chắc chắn. Đã đủ cân, chỉ thiếu đạm → cân nhắc whey protein thay vì mass.
+
+- [cách chọn mass theo calo cần bù](https://wheyshop.vn/sua-tang-can)
+- [whey protein khi đã đủ cân nhưng thiếu đạm](https://wheyshop.vn/whey-protein)
+- [WheyShop — Hà Nội, Vinh, Đà Nẵng, TP.HCM](https://wheyshop.vn)
+
+Hotline: 0965 33 58 58.
+
+
 ## Basic Supplements WHEY — Superior Whey Protein Blend
 
 Price checked 25/12/2026: 5Lbs (2.27kg) 2,200,000 VND for about 65 servings (about 33,800 VND per serving); 2Lbs (908g) 1,150,000 VND for about 26 servings (about 44,200 VND per serving). Each 35g scoop provides 25g protein, 130 kcal, 5g carbs, 3g sugar, 1.5g fat and 1g fiber. It is a three-source blend (whey concentrate + isolate + hydrolyzed whey), not 100% isolate, so lactose remains; flavors are Churros and Tres Leches.
