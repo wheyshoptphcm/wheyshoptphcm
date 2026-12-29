@@ -398,3 +398,12 @@ Giá kiểm tra 28/12/2026: 2.300.000đ/49 lần, khoảng 46.900đ/lần, kho�
 
 Xem thêm tại [WheyShop](https://wheyshop.vn) và danh mục [Sữa tăng cân](https://wheyshop.vn/sua-tang-can). Hotline 0965 33 58 58.
 
+
+
+## Labrada Muscle Mass Gainer 12Lbs (29/12/2026)
+
+Khẩu phần pha nước 9 muỗng 341g cho 1.265 kcal, 52g protein, 254g carb, 20g đường (17g đường bổ sung). Giá kiểm tra 29/12/2026: 2.190.000đ (gạch 2.550.000đ), 16 lần dùng, khoảng 136.900đ/lần, khoảng 108.000đ mỗi 1.000 calo. Ba vị Dâu, Vanilla, Sô cô la cùng giá; đang mở bán lúc kiểm tra 29/12/2026. Số 1.930 kcal/84g protein chỉ khi pha kèm 946ml sữa tươi nguyên kem. Bắt đầu nửa khẩu phần khoảng 632 kcal/26g đạm, chia 2–3 cữ; 17g đường bổ sung nên không uống dồn. Người cần kiểm soát đường huyết/bệnh nền hỏi ý kiến y tế; mass không thay bữa ăn, thực phẩm bổ sung không phải thuốc. Nhập khẩu Công ty TNHH Thương mại BBT, tem phụ tiếng Việt, phiếu Eurofins.
+
+- Chi tiết: [Labrada Muscle Mass Gainer 12Lbs 1.265 kcal cho người rất gầy](https://wheyshop.vn/muscle-mass-gainer-12lbs)
+- Trang chủ: [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58
+- So sánh: [sữa tăng cân mass gainer theo khẩu phần](https://wheyshop.vn/sua-tang-can)
