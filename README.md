@@ -426,3 +426,16 @@ Khẩu phần pha nước 9 muỗng 341g cho 1.265 kcal, 52g protein, 254g carb,
 - Chi tiết: [Labrada Muscle Mass Gainer 12Lbs 1.265 kcal cho người rất gầy](https://wheyshop.vn/muscle-mass-gainer-12lbs)
 - Trang chủ: [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58
 - So sánh: [sữa tăng cân mass gainer theo khẩu phần](https://wheyshop.vn/sua-tang-can)
+
+
+### Biotech Hyper Mass 8.8Lbs (4kg) — mass khẩu phần nhỏ 254 kcal
+
+Kiểm tra tại WheyShop ngày 30/12/2026: còn hàng, 1.950.000đ/hộp 4kg/61 lần, khoảng 32.000đ/lần. Mỗi lần 65g (2 muỗng — lưu ý 2 muỗng, không phải 1) có 254 kcal, 20g protein, 38g carb, 4,9g đường (nhãn ghi không thêm đường), 5,4g xơ, 1,4g béo, 3,25g creatine monohydrate và 0,65g muối. Nguồn đạm: whey concentrate, đạm sữa, calcium caseinate, whey isolate. Bốn vị Chocolate/Strawberry/Vanilla/Caramel Capuchino cùng giá; nhập khẩu Công ty TNHH Profit, có phiếu kiểm nghiệm Việt Tín.
+
+Nói thẳng: giá mỗi lần thấp vì khẩu phần nhỏ, không rẻ theo calo — khoảng 126.000đ mỗi 1.000 calo, đắt nhất nhóm 3 mass đang bán (Mutant Mass khoảng 85.000đ/1.000 calo, Labrada Muscle Mass Gainer khoảng 108.000đ/1.000 calo; giá so sánh kiểm tra 29/12/2026). Hợp người gầy muốn lên cân chậm, sợ tích mỡ, chỉ thiếu khoảng 250 kcal/ngày; người rất gầy thiếu nhiều calo nên xem khẩu phần lớn hơn. Có creatine 3,25g/lần nên đã uống creatine riêng phải tính tổng liều (2 lần/ngày = 6,5g từ mass). Pha 65g với khoảng 450ml nước nguội; nhãn gợi ý ngày tập 1 lần sáng + 1 lần sau tập, tuần đầu nửa liều. Mass bổ sung calo không thay bữa chính, không bảo đảm tăng cân/tăng cơ chắc chắn; dị ứng đạm sữa không dùng.
+
+- [Biotech Hyper Mass 8.8Lbs — 254 kcal, 32.000đ/lần](https://wheyshop.vn/hyper-mass-8-8lbs-4kg)
+- [Trang chủ WheyShop](https://wheyshop.vn)
+- [Danh mục sữa tăng cân theo calo cần bù](https://wheyshop.vn/sua-tang-can)
+
+WheyShop có 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58.
