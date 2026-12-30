@@ -15,6 +15,15 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+### Scivation Xtend EAA Original 40 lần
+
+EAA liều nhỏ 5g đủ 9 axit amin thiết yếu, BCAA 3g tỷ lệ 2:1:1 (leucine 1,5g), natri 150mg, kali 120mg, 25 kcal, 0g đường, không caffeine. Giá theo vị kiểm tra 30/12/2026: Mango (bao bì cũ) 720.000đ, Blood Orange 780.000đ, Lemon Lime 780.000đ — 18.000–19.500đ/lần. Hợp thử EAA lần đầu, uống trong tập, tập bụng đói hoặc ăn chưa đủ đạm; leucine 1,5g thấp hơn BCAA 7g và EAA không thay whey hay bữa ăn đủ đạm. Pha 1 muỗng với 240–300ml nước lạnh.
+
+- [Mua Xtend EAA 40 lần theo vị](https://wheyshop.vn/scivation-xtend-eaa-original-40-servings)
+- [Trang chủ WheyShop](https://wheyshop.vn)
+- [Amino acids cho buổi tập](https://wheyshop.vn/bcaa-amino-acids)
+
+
 ## Chọn mass theo calo cần bù, không theo tên gọi tăng cân nhanh
 
 Thiếu ít calo, muốn lên chậm, sợ mỡ → khoảng 250 kcal/lần. Gầy vừa, mới dùng mass → 500–600 kcal/khẩu phần. Rất gầy, ăn ít → trên 1.000 kcal, nhưng bắt đầu nửa khẩu phần và chia 2 cữ. Số liệu kiểm tra 29/12/2026, giá có thể thay đổi.
