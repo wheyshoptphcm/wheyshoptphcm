@@ -15,6 +15,11 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+### Nutrex EAA+Hydration (30 lần dùng)
+
+[Nutrex EAA+Hydration 30 lần dùng](https://wheyshop.vn/nutrex-eaa-hydration-30-lan-dung) — kiểm tra 31/12/2026: 710.000đ/hộp, khoảng 23.700đ/lần, nút mua bình thường (thêm vào giỏ/mua ngay), 10 vị cùng giá. Mỗi muỗng ~13g: EAA 8g, BCAA 6g (leucine 3g, isoleucine 1,5g, valine 1,5g), Hydration Complex 1,5g (taurine 1g, Calci-K 345mg, nước dừa cô đặc 100mg, AstraGin 50mg); natri 90mg, kali 50mg, magie 20mg, canxi 60mg, phốt pho 30mg. Pha 300-500ml nước lạnh, không pha nước nóng, uống trong/sau tập. EAA không thay whey hay bữa ăn đủ đạm; đã ăn đủ đạm thì đây là phần thêm không bắt buộc. So sánh: PVL EAA Complete 21.000đ/lần, leucine 2,5g (nút đặt trước khi kiểm tra 31/12); Xtend EAA 18.000-19.500đ/lần, leucine 1,5g (kiểm tra 30/12). Xem thêm [BCAA & Amino Acids](https://wheyshop.vn/bcaa-amino-acids) tại [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58.
+
+
 ### Scivation Xtend EAA Original 40 lần
 
 EAA liều nhỏ 5g đủ 9 axit amin thiết yếu, BCAA 3g tỷ lệ 2:1:1 (leucine 1,5g), natri 150mg, kali 120mg, 25 kcal, 0g đường, không caffeine. Giá theo vị kiểm tra 30/12/2026: Mango (bao bì cũ) 720.000đ, Blood Orange 780.000đ, Lemon Lime 780.000đ — 18.000–19.500đ/lần. Hợp thử EAA lần đầu, uống trong tập, tập bụng đói hoặc ăn chưa đủ đạm; leucine 1,5g thấp hơn BCAA 7g và EAA không thay whey hay bữa ăn đủ đạm. Pha 1 muỗng với 240–300ml nước lạnh.
