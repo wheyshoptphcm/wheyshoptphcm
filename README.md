@@ -448,3 +448,15 @@ Nói thẳng: giá mỗi lần thấp vì khẩu phần nhỏ, không rẻ theo 
 - [Danh mục sữa tăng cân theo calo cần bù](https://wheyshop.vn/sua-tang-can)
 
 WheyShop có 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58.
+
+### PVL EAA Complete 30 lần dùng — EAA đủ 9 axit amin, leucine 2,5g (31/12/2026)
+
+Kiểm tra tại WheyShop ngày 31/12/2026: 630.000đ/hộp 369g/30 lần, tương đương 21.000đ/lần; trang sản phẩm đang hiển thị đặt hàng trước (số lượng ít hay hết hàng, nhận đặt trước). Một muỗng 12,3g cho tổng amino 7.200mg: BCAA 5.000mg tỷ lệ 2:1:1 (leucine 2.500mg, isoleucine 1.250mg, valine 1.250mg), các EAA còn lại kèm arginine 2.200mg, taurine 500mg, tyrosine 300mg, Lion's Mane 150mg, vitamin B1/B3/B6/B9/B12, BioPerine 5mg, 0g carb, 0g đường. Bốn vị Icy Blue Storm/Orange/Sweet Ice Tea/Tropical Punch cùng giá. Pha 250–500ml nước lạnh, uống trước tập 15–20 phút, trong hoặc sau tập; ngày nghỉ giữa hai bữa.
+
+Nói thẳng: Xtend EAA (kiểm tra 30/12/2026) 720.000–780.000đ/40 lần = 18.000–19.500đ/lần, rẻ hơn mỗi lần nhưng leucine chỉ 1,5g so với 2,5g của PVL. EAA không thay whey/bữa ăn đủ đạm; đã ăn đủ đạm và uống whey thì không bắt buộc, hợp nhất khi ăn chưa đủ đạm, tập bụng đói hoặc siết calo. Hộp 90 lần đang hết hàng, không phải lựa chọn đang có.
+
+- [PVL EAA Complete 30 lần dùng](https://wheyshop.vn/pvl-eaa-bcaa-complete)
+- [WheyShop — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM](https://wheyshop.vn)
+- [BCAA & amino acids cho buổi tập thiếu đạm](https://wheyshop.vn/bcaa-amino-acids)
+
+Hotline 0965 33 58 58.
