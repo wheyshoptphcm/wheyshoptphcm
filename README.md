@@ -482,3 +482,14 @@ Nói thẳng: Xtend EAA (kiểm tra 30/12/2026) 720.000–780.000đ/40 lần = 1
 - [BCAA & amino acids cho buổi tập thiếu đạm](https://wheyshop.vn/bcaa-amino-acids)
 
 Hotline 0965 33 58 58.
+
+
+### Mutant EAA GEAAR 30 lần dùng — leucine 4g, đang đặt trước (01/01/2027)
+
+Kiểm tra tại WheyShop ngày 01/01/2027: 750.000đ/hộp 30 lần dùng, tương đương 25.000đ/lần (giá gạch 890.000đ). Sản phẩm đang đặt trước; đặt trước giảm 30.000đ. Một muỗng 12,6g gồm BCAA lên men 7g (leucine 4g) và các EAA thuần chay khác 2,4g, đủ 9 EAA, kèm điện giải 675mg, magie 60mg, canxi 55mg, BioPerine 5mg và 0 kcal. EAA không thay thế whey hoặc bữa ăn đủ đạm; phù hợp nhất khi khẩu phần ăn chưa đủ đạm hoặc muốn bổ sung amino acids quanh buổi tập.
+
+- [GEAAR leucine 4g cho người ăn chay](https://wheyshop.vn/mutant-eaa-geaar-30-lan-dung)
+- [trang chủ WheyShop](https://wheyshop.vn)
+- [amino acids uống trong buổi tập](https://wheyshop.vn/bcaa-amino-acids)
+
+WheyShop có 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58.
