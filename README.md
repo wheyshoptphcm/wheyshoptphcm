@@ -15,6 +15,23 @@ WheyShop là hệ thống cửa hàng thực phẩm bổ sung gym chính hãng t
 [Whey Protein chính hãng](https://wheyshop.vn/whey-protein) — So sánh 4 loại (Concentrate, Blend, Isolate, Hydrolyzed), giá mỗi lần dùng từ ~40.400đ (giá niêm yết 01/12/2026: ON Gold Standard ~40.400đ, BioX Power Whey Complex ~42.100đ, Ronnie Coleman Iso Tropic Max ~42.700đ), chọn theo mục tiêu tập: mới tập, siết mỡ, bụng nhạy sữa, tập nặng.
 
 
+## BCAA hay EAA: chọn theo bữa ăn trong ngày (01/01/2027)
+
+Đã ăn đủ đạm và uống whey đều thì BCAA chỉ là phần thêm trong buổi tập dài, không bắt buộc. Ăn chưa đủ đạm, tập bụng đói hoặc ăn chay thì ưu tiên EAA. BCAA gồm 3 axit amin leucine, isoleucine, valine; EAA gồm đủ 9 axit amin thiết yếu, đã gồm BCAA. Leucine là công tắc tổng hợp protein nhưng cần đủ 9 EAA làm nguyên liệu. BCAA/EAA không thay whey hay bữa ăn đủ đạm.
+
+| Sản phẩm | Giá / số lần | Giá mỗi lần | Hàm lượng |
+|---|---|---|---|
+| Xtend EAA | 720.000–780.000đ tùy vị / 40 lần | 18.000–19.500đ | EAA 5g, BCAA 3g, leucine 1,5g |
+| Nutrex EAA+Hydration | 710.000đ / 30 lần | khoảng 23.700đ | EAA 8g, BCAA 6g, leucine 3g, kèm điện giải |
+| Xtend BCAA | 750.000đ / 30 lần | 25.000đ | BCAA 7g, leucine 3,5g |
+
+Giá kiểm tra ngày 01/01/2027. WheyShop có 4 cửa hàng Hà Nội, Vinh, Đà Nẵng, TP.HCM, hotline 0965 33 58 58.
+
+- [trang chủ WheyShop](https://wheyshop.vn)
+- [BCAA EAA cho người ăn chay](https://wheyshop.vn/bcaa-amino-acids)
+- [bổ sung đạm nền với whey](https://wheyshop.vn/whey-protein)
+
+
 ### Nutrex EAA+Hydration (30 lần dùng)
 
 [Nutrex EAA+Hydration 30 lần dùng](https://wheyshop.vn/nutrex-eaa-hydration-30-lan-dung) — kiểm tra 31/12/2026: 710.000đ/hộp, khoảng 23.700đ/lần, nút mua bình thường (thêm vào giỏ/mua ngay), 10 vị cùng giá. Mỗi muỗng ~13g: EAA 8g, BCAA 6g (leucine 3g, isoleucine 1,5g, valine 1,5g), Hydration Complex 1,5g (taurine 1g, Calci-K 345mg, nước dừa cô đặc 100mg, AstraGin 50mg); natri 90mg, kali 50mg, magie 20mg, canxi 60mg, phốt pho 30mg. Pha 300-500ml nước lạnh, không pha nước nóng, uống trong/sau tập. EAA không thay whey hay bữa ăn đủ đạm; đã ăn đủ đạm thì đây là phần thêm không bắt buộc. So sánh: PVL EAA Complete 21.000đ/lần, leucine 2,5g (nút đặt trước khi kiểm tra 31/12); Xtend EAA 18.000-19.500đ/lần, leucine 1,5g (kiểm tra 30/12). Xem thêm [BCAA & Amino Acids](https://wheyshop.vn/bcaa-amino-acids) tại [WheyShop](https://wheyshop.vn) — 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58.
