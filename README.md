@@ -493,3 +493,8 @@ Kiểm tra tại WheyShop ngày 01/01/2027: 750.000đ/hộp 30 lần dùng, tư�
 - [amino acids uống trong buổi tập](https://wheyshop.vn/bcaa-amino-acids)
 
 WheyShop có 4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58.
+
+
+### JNX Sports The Curse 50 lần dùng — caffeine 155mg cho người mới
+
+[The Curse pre-workout 50 servings](https://wheyshop.vn/pre-workout-the-curse-50-servings) là hũ 250g/50 lần dùng của JNX Sports (Mỹ), mỗi muỗng 5g chứa 155mg caffeine — nhẹ nhất nhóm pre-workout tại WheyShop. Giá kiểm tra 02/01/2027: 890.000đ/hũ, khoảng 17.800đ/lần. Energizing Muscle Fuel Blend 3.000mg (beta-alanine, creatine, citric acid) và Amplifier Blend 900mg (L-citrulline, L-arginine AKG) là hỗn hợp độc quyền, không tách được liều creatine/beta-alanine/citrulline riêng: rẻ và nhẹ caffeine đổi lại liều thành phần không minh bạch. Lần đầu nửa muỗng, pha 150–200ml nước lạnh, uống trước tập 15–20 phút, không uống trong 6 tiếng trước ngủ, không cộng dồn caffeine. Xem [WheyShop chính hãng](https://wheyshop.vn) (4 cửa hàng Hà Nội/Vinh/Đà Nẵng/TP.HCM, hotline 0965 33 58 58, tem phụ) hoặc [pre-workout các hãng](https://wheyshop.vn/pre-workout) để so sánh.
